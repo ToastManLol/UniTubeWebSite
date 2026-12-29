@@ -1,0 +1,70 @@
+body {
+    background-color: #483432;
+}
+header {
+    padding: 10px;
+    background-color: #694A47;
+}
+
+.UI {
+    display: inline-block;
+}
+
+.UI a{
+    margin: 10px;
+    color: #FFF0DE;
+    text-decoration: none;
+}
+.UI a:hover {
+    color: #96C1C5;
+    text-decoration: none;
+}
+
+#Title {
+    color: #FFF0DE;
+    font-size: 100px;
+    text-align: center;
+}
+
+#Subtitle {
+    text-align: center;
+    font-size: 40px;
+    color: #FFF0DE;
+}
+
+main p {
+    font-size: 30px;
+    color: #FFF0DE;
+    text-align: center;
+}
+
+p {
+    color: #FFF0DE;
+}
+
+#disclaimer {
+    color: #96C1C5;
+}
+
+.Video-Class, .Gallery-Class {
+    display: inline-block;
+}
+
+.Video-Class:hover, .Gallery-Class:hover{
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.Video-Class figcaption, .Gallery-Class figcaption {
+    color: #FFF0DE;
+    text-align: center;
+}
+
+.Video-Class video, .Gallery-Class img {
+    width: 300px;
+}
+
+.Video-Class video {
+    height: 200px;
+}
+
